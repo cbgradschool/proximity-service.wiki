@@ -70,5 +70,7 @@ pub async fn get_owner(
 **Notes:**
 - I/O meaning interaction with devices such as a hard drive, network or database.
 - All instrumentation concerns are visually separated by execution concerns.
+- Following this pattern enables to create spans for each respective routine and enrich the span fields with relevant data.
+- This lends itself to decoupling. 
 
 
