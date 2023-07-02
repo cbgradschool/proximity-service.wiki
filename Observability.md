@@ -5,7 +5,9 @@ We use [OpenTelemetry](https://opentelemetry.io/docs/what-is-opentelemetry/) to 
 
 ---- 
 ## Configuration
+
 **Automatic**
+
 Refers to instrumentation that is automatically configured for you without having to write any code.
 
 **Manual**
