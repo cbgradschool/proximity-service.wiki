@@ -13,7 +13,7 @@ Refers to instrumentation that is automatically configured for you without havin
 
 ## Queries
 
-### ODD (Observability Driven Development)
+## ODD (Observability Driven Development)
 Focuses on defining instrumentation to determine what's happening in relation to a requirement before any code makes it to production. In the same way that you write tests to account for known knowns, instrumentation allows you to account for the unknown unknowns which by extension helps you answer the question:
 > "How will I know when this isn't working?"
 
