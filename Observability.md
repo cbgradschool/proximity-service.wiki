@@ -4,6 +4,15 @@
 We use [OpenTelemetry](https://opentelemetry.io/docs/what-is-opentelemetry/) to generate, collect and export telemetry data (metrics, logs and traces). OpenTelemetry, also known as OTel for short, is a vendor-neutral, open-source observability framework. As an industry-standard, it's natively supported by a number of vendors, and currently at the moment we export this telemetry data to [Honeycomb](https://www.honeycomb.io/), our choice for a commercial observability back-end. -- [RFC](https://github.com/cbgradschool/proximity-service/discussions/22)
 
 ---- 
+### Configuration
+Automatic
+Refers to instrumentation that is automatically configured for you without having to write any code.
+
+Manual
+-> `ODD (Observability Driven Development)`
+
+### Queries
+
 ### ODD (Observability Driven Development)
 Focuses on defining instrumentation to determine what's happening in relation to a requirement before any code makes it to production. In the same way that you write tests to account for known knowns, instrumentation allows you to account for the unknown unknowns which by extension helps you answer the question:
 > "How will I know when this isn't working?"
