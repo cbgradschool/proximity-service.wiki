@@ -5,10 +5,10 @@ We use [OpenTelemetry](https://opentelemetry.io/docs/what-is-opentelemetry/) to 
 
 ---- 
 ### Configuration
-Automatic
+**Automatic**
 Refers to instrumentation that is automatically configured for you without having to write any code.
 
-Manual
+**Manual**
 -> `ODD (Observability Driven Development)`
 
 ### Queries
